@@ -8,4 +8,4 @@ def main(message):
     bot.send_message(message.chat.id, 'Привет!')
 
 
-bot.polling(none_stop=True)
+bot.infinity_polling()
